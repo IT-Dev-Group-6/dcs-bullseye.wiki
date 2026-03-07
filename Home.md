@@ -11,9 +11,10 @@ Manage multiple DCS World dedicated servers from Discord with slash commands, au
 ## Pages
 
 ### Setup & Operations
+- [[VPS Setup]] — Install the orchestrator and bot on a fresh Linux VPS
+- [[Community Host Setup]] — Connect a Windows DCS machine to an existing platform
 - [[Network Overview]] — Architecture, frp tunnel, player connectivity
-- [[Community Host Setup]] — How to join as a community host
-- [[Deployment]] — VPS and Windows node deployment reference
+- [[Deployment]] — Production deployment reference
 
 ### Using the Bot
 - [[Bot Commands]] — All 17 `/dcs` commands with descriptions
