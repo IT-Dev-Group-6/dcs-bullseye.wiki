@@ -4,7 +4,7 @@ Reference for the production deployment. For community host setup, see [[Communi
 
 ---
 
-## VPS (Linode)
+## VPS
 
 **Services:**
 
@@ -39,7 +39,7 @@ ssh root@<VPS> "systemctl restart dcs-discord-bot"
 |---------|-------------|
 | `DCSAgent` | FastAPI agent on port 8787 |
 | `DCSAgentTunnel` | frp client — maintains tunnel to VPS |
-| `DCS-SouthernBBQ` etc. | One NSSM service per DCS instance |
+| `DCS-<InstanceName>` | One NSSM service per DCS instance |
 
 **Paths:**
 

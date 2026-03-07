@@ -34,13 +34,3 @@ Discord → Bot (VPS) → Orchestrator (VPS) → frp tunnel → Agent (Windows) 
 - **Discord Bot** — Slash command interface. Talks to the orchestrator. Posts status embeds, alerts, and notifications.
 - **frp** — Reverse tunnel. Windows machines connect outbound to the VPS — no public IP or open ports needed on the Windows side.
 
----
-
-## Live Servers
-
-| Server | Notes |
-|--------|-------|
-| SouthernBBQ | Primary |
-| SmokeyBBQ | Primary |
-| MemphisBBQ | Primary |
-| TexasBBQ | Primary |

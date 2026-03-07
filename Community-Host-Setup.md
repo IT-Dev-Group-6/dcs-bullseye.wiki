@@ -20,7 +20,7 @@ How to join the platform as a community host and let your DCS server be managed 
 Get your invite code from the server admin via Discord — they will send you the complete install command via `/dcs invite`. It looks like this:
 
 ```powershell
-$f="$env:TEMP\install-agent.ps1"; iwr -UseBasicParsing https://goon.gsquad.cc/install/install.ps1 -OutFile $f; powershell -ExecutionPolicy Bypass -File $f -InviteCode GOON-XXXX-XXXX-XXXX -OrchestratorUrl https://goon.gsquad.cc
+$f="$env:TEMP\install-agent.ps1"; iwr -UseBasicParsing https://your-orchestrator-url/install/install.ps1 -OutFile $f; powershell -ExecutionPolicy Bypass -File $f -InviteCode XXXX-XXXX-XXXX-XXXX -OrchestratorUrl https://your-orchestrator-url
 ```
 
 Run the exact command the admin sends you — don't modify the URL or invite code.
@@ -58,7 +58,7 @@ Drop `.miz` files here and they will show up in `/dcs mission`. If the folder al
 If the server admin pushes an update, run this in **PowerShell as Administrator**:
 
 ```powershell
-$f="$env:TEMP\install-agent.ps1"; iwr -UseBasicParsing https://goon.gsquad.cc/install/install.ps1 -OutFile $f; powershell -ExecutionPolicy Bypass -File $f -Update
+$f="$env:TEMP\install-agent.ps1"; iwr -UseBasicParsing https://your-orchestrator-url/install/install.ps1 -OutFile $f; powershell -ExecutionPolicy Bypass -File $f -Update
 ```
 
 This pulls the latest agent code and restarts the service. No re-registration needed.
