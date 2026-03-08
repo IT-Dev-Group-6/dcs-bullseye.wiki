@@ -24,4 +24,4 @@
 | 7 | Analytics data retention / pruning | Easy | Auto-delete events older than N days to keep DB small |
 | 8 | `/dcs stats` trend comparison | Medium | Compare this week vs last week |
 | 9 | Adaptive Defense mission | Hard | Dynamic DCS mission — spawns threats based on player aircraft and loadout |
-| 10 | Goonfront campaign | Hard | Large-scale tug-of-war campaign on Caucasus |
+| 10 | Large-scale campaign | Hard | Tug-of-war campaign on Caucasus with zone capture, troop drops, and frontline push mechanics |
